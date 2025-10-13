@@ -122,10 +122,10 @@ Summary: 关于我的简介
 
 ```bash
 # 生成网站
-bpelican content
+pelican content -o output -s pelicanconf.py
 
 # 启动本地服务器预览
-pelican --listen
+pelican -l content -o output -s pelicanconf.py
 ```
 
 然后在浏览器中访问 `http://localhost:8000` 查看网站效果。
