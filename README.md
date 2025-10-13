@@ -4,9 +4,12 @@
 
 这是一个使用Python技术栈构建的个人网站，托管在GitHub Pages上。网站设计用于定期执行Python代码并展示运行结果。
 
+[访问我的个人网站](https://mx597014232.github.io)
+https://mx597014232.github.io
+
 ## 环境配置
 
-由于您已经安装了`uv`（现代化Python包管理器），我们将使用它来配置开发环境。
+安装`uv`（现代化Python包管理器），我们将使用它来配置开发环境。
 
 ### 1. 确认uv安装
 
@@ -55,5 +58,18 @@ uv pip install pelican markdown ghp-import
 2. 创建和编辑网站内容
 3. 配置定期执行Python代码的脚本
 4. 设置自动部署到GitHub Pages
+
+### 5. 后续操作
+
+'''bash
+使用ghp-import工具将生成的网站内容部署到GitHub Pages。
+ghp-import -m Generate Pelican site -b main output --no-jekyll
+'''
+
+
+```bash
+# 把网站内容推送到GitHub上，完成最终部署。
+git push origin main
+```
 
 详细说明将在后续文档中提供。
