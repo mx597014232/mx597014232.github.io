@@ -1,0 +1,5 @@
+# 项目依赖包列表
+pelican>=4.8.0
+markdown>=3.4.0
+ghp-import>=2.1.0
+python-dateutil>=2.8.0
